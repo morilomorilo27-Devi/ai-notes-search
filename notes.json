@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Training and test sets",
+    "text": "A model learns patterns from the training set. Keep the test set separate to measure how well the model performs on unseen data."
+  },
+  {
+    "title": "Overfitting",
+    "text": "Overfitting happens when a model learns details specific to the training data. High training accuracy and low validation accuracy can be a warning sign."
+  },
+  {
+    "title": "Precision and recall",
+    "text": "Precision measures how many predicted positives are correct. Recall measures how many actual positives the classifier finds."
+  },
+  {
+    "title": "Keyword search",
+    "text": "Keyword search compares words in a query with words in documents. Exact word matching can miss synonyms."
+  },
+  {
+    "title": "Embeddings",
+    "text": "Embeddings represent text as numerical vectors. A semantic search system can compare vectors to find passages with similar meanings."
+  }
+]
